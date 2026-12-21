@@ -1,5 +1,5 @@
-# DestiAlert-Web
+# DestiAlert-Web · 3.0
 
-Eigenständige statische Website. App-Code bleibt privat in DestiAlert.
+Statische Vorschau für GitHub Pages. Deutsch liegt im Stammverzeichnis, die Übersetzungen in fr/, it/ und en/. Alle fünf Seiten sind je Sprache vorhanden. Sprachwechsel führen zur entsprechenden Seite. Keine Laufzeitübersetzung, keine Cookies und kein automatischer Abruf von Spendenprojekten. Änderungen in allen Sprachen nachführen.
 
-Vor Freigabe: Anbietername, Kontaktanschrift und Support-E-Mail ergänzen; Datenschutzbedingungen und Lizenz des Haltestellendienstes prüfen; Hosting- und Support-Datenschutz vervollständigen; rechtliche Texte freigeben; echte Screenshots und Store-Link ergänzen; Entwurfshinweis und noindex entfernen; GitHub Pages aus main/root aktivieren und URLs testen. Das App-Icon entspricht dem Original aus dem iOS-Projekt.
+Vor Veröffentlichung Anbieteranschrift, Datenschutz und Nutzungsbedingungen prüfen, TestFlight- und Versionshinweise abgleichen, Store-Link und echte Screenshots ergänzen. noindex bis zur Freigabe beibehalten.
